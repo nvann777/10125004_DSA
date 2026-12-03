@@ -1,0 +1,15 @@
+D:\Buoi03_Stack_Queue\Buoi03_Stack_Queue\Buoi03_Stack_Queue\bin\Debug\net10.0\Buoi03_Stack_Queue.exe
+D:\Buoi03_Stack_Queue\Buoi03_Stack_Queue\Buoi03_Stack_Queue\bin\Debug\net10.0\Buoi03_Stack_Queue.deps.json
+D:\Buoi03_Stack_Queue\Buoi03_Stack_Queue\Buoi03_Stack_Queue\bin\Debug\net10.0\Buoi03_Stack_Queue.runtimeconfig.json
+D:\Buoi03_Stack_Queue\Buoi03_Stack_Queue\Buoi03_Stack_Queue\bin\Debug\net10.0\Buoi03_Stack_Queue.dll
+D:\Buoi03_Stack_Queue\Buoi03_Stack_Queue\Buoi03_Stack_Queue\bin\Debug\net10.0\Buoi03_Stack_Queue.pdb
+D:\Buoi03_Stack_Queue\Buoi03_Stack_Queue\Buoi03_Stack_Queue\obj\Debug\net10.0\Buoi03_Stack_Queue.GeneratedMSBuildEditorConfig.editorconfig
+D:\Buoi03_Stack_Queue\Buoi03_Stack_Queue\Buoi03_Stack_Queue\obj\Debug\net10.0\Buoi03_Stack_Queue.AssemblyInfoInputs.cache
+D:\Buoi03_Stack_Queue\Buoi03_Stack_Queue\Buoi03_Stack_Queue\obj\Debug\net10.0\Buoi03_Stack_Queue.AssemblyInfo.cs
+D:\Buoi03_Stack_Queue\Buoi03_Stack_Queue\Buoi03_Stack_Queue\obj\Debug\net10.0\Buoi03_Stack_Queue.csproj.CoreCompileInputs.cache
+D:\Buoi03_Stack_Queue\Buoi03_Stack_Queue\Buoi03_Stack_Queue\obj\Debug\net10.0\Buoi03_Stack_Queue.dll
+D:\Buoi03_Stack_Queue\Buoi03_Stack_Queue\Buoi03_Stack_Queue\obj\Debug\net10.0\refint\Buoi03_Stack_Queue.dll
+D:\Buoi03_Stack_Queue\Buoi03_Stack_Queue\Buoi03_Stack_Queue\obj\Debug\net10.0\Buoi03_Stack_Queue.pdb
+D:\Buoi03_Stack_Queue\Buoi03_Stack_Queue\Buoi03_Stack_Queue\obj\Debug\net10.0\Buoi03_Stack_Queue.genruntimeconfig.cache
+D:\Buoi03_Stack_Queue\Buoi03_Stack_Queue\Buoi03_Stack_Queue\obj\Debug\net10.0\ref\Buoi03_Stack_Queue.dll
+D:\Buoi03_Stack_Queue\Buoi03_Stack_Queue\Buoi03_Stack_Queue\obj\Debug\net10.0\Buoi03_S.E5B531A3.Up2Date
